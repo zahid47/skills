@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex ImageGen"
+  short_description: "Generate images through Codex CLI"
+  default_prompt: "Use $codex-imagegen to generate an image and save it in this workspace."
