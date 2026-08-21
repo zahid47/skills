@@ -16,14 +16,6 @@ Build or audit a high-converting landing page using the landing-page subset of M
 - Use for: landing page, sales page, marketing page, hero section, headline, CTA, conversion problems.
 - Don't use for: choosing a pricing model, naming the product, or planning traffic/distribution (out of scope — see bottom).
 
-## Mode detection
-
-| Input | Mode |
-|---|---|
-| Product description (no existing page) | **Create** |
-| A URL | **Audit** — fetch the live page; if it can't be fetched, ask for pasted copy |
-| Pasted copy/screenshot of a page | **Audit** |
-
 ## The principles (the reference)
 
 Apply every one. Numbers are Marc's original numbering.
