@@ -1,0 +1,6 @@
+interface:
+  display_name: "Delegate Subtasks"
+  short_description: "Delegate selected subtasks on request"
+  default_prompt: "Use $delegate to assign suitable bounded subtasks while retaining responsibility for the overall task."
+policy:
+  allow_implicit_invocation: false

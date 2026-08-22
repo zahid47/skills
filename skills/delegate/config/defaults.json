@@ -1,0 +1,38 @@
+{
+  "cache_ttl_seconds": 21600,
+  "selection": {
+    "default_worker_count": 1,
+    "max_worker_count": 3,
+    "providers": {
+      "codex": {
+        "command": "codex",
+        "eligible_when_unpinned": true,
+        "explicit_only": false,
+        "quota_pressure": "unknown"
+      },
+      "agy": {
+        "command": "agy",
+        "eligible_when_unpinned": true,
+        "explicit_only": false,
+        "allowed_model_patterns": [
+          "^gemini-"
+        ],
+        "quota_pressure": "unknown"
+      },
+      "opencode": {
+        "command": "opencode",
+        "eligible_when_unpinned": true,
+        "explicit_only": false,
+        "require_zero_input_cost": true,
+        "require_zero_output_cost": true,
+        "quota_pressure": "unknown"
+      },
+      "claude": {
+        "command": "claude",
+        "eligible_when_unpinned": false,
+        "explicit_only": true,
+        "quota_pressure": "unknown"
+      }
+    }
+  }
+}
